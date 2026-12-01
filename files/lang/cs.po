@@ -3094,6 +3094,31 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+"Tržnice slouží ke směně surovin. Čím více tržnic kontroluješ, tím lepší bude "
+"směnný kurz."
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+"Tržnice slouží ke směně surovin. Čím více tržnic kontroluješ, tím lepší bude "
+"směnný kurz."
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3127,6 +3152,9 @@ msgstr "Tvoje suroviny"
 
 msgid "Available Trades"
 msgstr "Možno zaměnit"
+
+msgid "Exchange Rate"
+msgstr ""
 
 msgid "guarded by %{count} %{monster}"
 msgstr "hlídají %{monster} (%{count} jednotek)"
@@ -3796,6 +3824,10 @@ msgstr "Osobnost:"
 msgid "Best Monster:"
 msgstr "Nejlepší jednotka:"
 
+#, fuzzy
+msgid "Select monster:"
+msgstr "Vybrat jednotku:"
+
 msgid "Random Castle Name"
 msgstr "Náhodný název hradu"
 
@@ -3975,14 +4007,11 @@ msgstr "Smazat stávající událost."
 msgid "Effects:"
 msgstr "Efekty:"
 
-msgid "Conditions:"
-msgstr "Podmínky:"
+msgid "Computer colors allowed to get the event:"
+msgstr "Barvy počítače, kterým je povoleno získat událost:"
 
 msgid "Cancel event after first visit"
 msgstr "Zrušit událost po první návštěvě"
-
-msgid "Computer colors allowed to get the event:"
-msgstr "Barvy počítače, kterým je povoleno získat událost:"
 
 msgid "Set Experience value:"
 msgstr "Nastavit množství zkušeností:"
@@ -4011,6 +4040,14 @@ msgstr "Odstranit sekundární dovednost"
 msgid "Delete the Secondary Skill from the event."
 msgstr "Odstranit sekundární dovednost z události."
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Vybrat jednotky:"
+
+#, fuzzy
+msgid "Delete the monsters from the event."
+msgstr "Odstranit sekundární dovednost z události."
+
 msgid "No resources will be part of this event."
 msgstr "Žádné suroviny nebudou součástí této události."
 
@@ -4025,6 +4062,10 @@ msgstr ""
 "Pokud je toto zaškrtávací políčko zaškrtnuto, událost se spustí pouze "
 "jednou. Pokud není zaškrtnuto, událost se spustí pokaždé, když některý z "
 "uvedených hráčů překročí políčko s událostí."
+
+#, fuzzy
+msgid "No monster will be given by the event."
+msgstr "Událost neposkytne žádný artefakt."
 
 msgid "Click to make selection."
 msgstr "Kliknutím proveď výběr."
@@ -5664,6 +5705,10 @@ msgstr "Nahoru"
 
 msgid "hotkey|default down"
 msgstr "Dolů"
+
+#, fuzzy
+msgid "hotkey|default delete"
+msgstr "Vlevo"
 
 msgid "hotkey|toggle fullscreen"
 msgstr "Přepnout na celou obrazovku"
@@ -8137,6 +8182,10 @@ msgstr ""
 "své mapy dám zadarmo!\""
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -8650,6 +8699,16 @@ msgstr "Nastavit počet bodů magie:"
 
 msgid "View Spell Points Info"
 msgstr "Zobrazit informace o bodech magie"
+
+#, fuzzy
+msgid "Sleep Mode"
+msgstr "Režim řek"
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 msgid "Set patrol radius in tiles:"
 msgstr "Nastavit hlídkový poloměr v polích:"
@@ -12436,10 +12495,10 @@ msgstr "Přivolat loď"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Přivolá nejbližší neobsazenou přátelskou loď na přilehlé místo na pobřeží. "
 "Přátelská loď je tvá aktuálně postavená loď, nebo loď naposledy použitá tvým "
@@ -12668,28 +12727,5 @@ msgstr "On jí řekl: Yada yada yada... ona pak řekla: Bla, bla, bla..."
 msgid "An unknown force is being resurrected..."
 msgstr "Neznámá síla se probouzí..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Kurz: %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Zvyšuje útočnou sílu jednotky."
-
-#~ msgid "Create a new map from scratch."
-#~ msgstr "Vytvořit novou mapu od základu."
-
-#~ msgid ""
-#~ "Cell\n"
-#~ "Details"
-#~ msgstr ""
-#~ "Podrobnosti\n"
-#~ "buňky"
-
-#~ msgid "and many-many other contributors and supporters!"
-#~ msgstr "a mnoho dalších přispěvatelů a podporovatelů!"
-
-#~ msgid "AI"
-#~ msgstr "AI"
-
-#, fuzzy
-#~ msgid "Click to set this hero to be AI-controlled."
-#~ msgstr "Kliknout pro výběr barvy."
+#~ msgid "Conditions:"
+#~ msgstr "Podmínky:"

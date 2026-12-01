@@ -3113,6 +3113,31 @@ msgid "n/a"
 msgstr "н/д"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+"Ринок можна використовувати щоб обміняти один ресурс на інший. Чим більше "
+"ринків ви контролюєте, тим краще курс обміну."
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+"Ринок можна використовувати щоб обміняти один ресурс на інший. Чим більше "
+"ринків ви контролюєте, тим краще курс обміну."
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3146,6 +3171,9 @@ msgstr "Ваші ресурси"
 
 msgid "Available Trades"
 msgstr "Доступні ресурси"
+
+msgid "Exchange Rate"
+msgstr ""
 
 msgid "guarded by %{count} %{monster}"
 msgstr "охороняється %{count} %{monster}"
@@ -3820,6 +3848,10 @@ msgstr "Особистість:"
 msgid "Best Monster:"
 msgstr "Найсильніший монстр:"
 
+#, fuzzy
+msgid "Select monster:"
+msgstr "Оберіть монстра:"
+
 msgid "Random Castle Name"
 msgstr "Випадкова назва замку"
 
@@ -4001,14 +4033,11 @@ msgstr "Видалити існуючу подію."
 msgid "Effects:"
 msgstr "Ефекти:"
 
-msgid "Conditions:"
-msgstr "Умови:"
+msgid "Computer colors allowed to get the event:"
+msgstr "Кольори гравців-комп'ютерів, яким дозволено отримати подію:"
 
 msgid "Cancel event after first visit"
 msgstr "Скасувати подію після першого відвідування"
-
-msgid "Computer colors allowed to get the event:"
-msgstr "Кольори гравців-комп'ютерів, яким дозволено отримати подію:"
 
 msgid "Set Experience value:"
 msgstr "Задати кількість досвіду:"
@@ -4037,6 +4066,14 @@ msgstr "Видалити вторинне вміння"
 msgid "Delete the Secondary Skill from the event."
 msgstr "Видалити вторинне вміння з події."
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Оберіть монстрів:"
+
+#, fuzzy
+msgid "Delete the monsters from the event."
+msgstr "Видалити вторинне вміння з події."
+
 msgid "No resources will be part of this event."
 msgstr "Жодні ресурси не будуть частиною цієї події."
 
@@ -4051,6 +4088,10 @@ msgstr ""
 "Якщо цей прапорець встановлено, подія спрацює лише один раз. Якщо прапорець "
 "не встановлено, подія спрацьовуватиме щоразу, коли один із зазначених "
 "гравців перетинатиме мітку події."
+
+#, fuzzy
+msgid "No monster will be given by the event."
+msgstr "Жоден артефакт не буде виданий у події."
 
 msgid "Click to make selection."
 msgstr "Тицьніть, щоб зробити вибір."
@@ -5727,6 +5768,10 @@ msgstr "вгору"
 
 msgid "hotkey|default down"
 msgstr "вниз"
+
+#, fuzzy
+msgid "hotkey|default delete"
+msgstr "ліворуч"
 
 msgid "hotkey|toggle fullscreen"
 msgstr "повноекранний режим увімк/вимк"
@@ -8265,6 +8310,10 @@ msgstr ""
 "віддам свої мапи безкоштовно!\""
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -8789,6 +8838,16 @@ msgstr "Задати кількість очок мани:"
 
 msgid "View Spell Points Info"
 msgstr "Переглянути інформацію про очки магії"
+
+#, fuzzy
+msgid "Sleep Mode"
+msgstr "Річки"
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 msgid "Set patrol radius in tiles:"
 msgstr "Встановити радіус патрулювання в стільниках:"
@@ -12638,10 +12697,10 @@ msgstr "Виклик корабля"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Викликає найближчий дружній незайнятий корабель на розташовану поруч з "
 "героєм водойму. Корабель вважається дружнім, якщо він був збудований вами, "
@@ -12870,50 +12929,5 @@ msgstr ""
 msgid "An unknown force is being resurrected..."
 msgstr "Невідома сила постає знов..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Ставка: %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Збільшує навичку атаки обраного дружнього загону."
-
-#~ msgid "Easy"
-#~ msgstr "Легко"
-
-#~ msgid "Hard"
-#~ msgstr "Важко"
-
-#, fuzzy
-#~ msgid ""
-#~ "RESURRECTION\n"
-#~ "CAMPAIGN"
-#~ msgstr ""
-#~ "КАМПАНІЇ\n"
-#~ "ДОПОВНЕННЯ"
-
-#~ msgid "Create a new map from scratch."
-#~ msgstr "Створити нову мапу з чистого аркуша."
-
-#~ msgid ""
-#~ "Cell\n"
-#~ "Details"
-#~ msgstr ""
-#~ "Стільник\n"
-#~ "Деталі"
-
-#~ msgid "and many-many other contributors and supporters!"
-#~ msgstr "та багато-багато інших дописувачів і підтримувачів!"
-
-#~ msgid "AI"
-#~ msgstr "Комп'ютер"
-
-#~ msgid "Click to set this hero to be AI-controlled."
-#~ msgstr "Тицьніть, щоб встановити цього героя як керованого комп'ютером."
-
-#~ msgid ""
-#~ "You are about to change the map's language from %{oldLanguage} to %"
-#~ "{newLanguage}. Some texts might not be displayed properly after this. Do "
-#~ "you want to proceed?"
-#~ msgstr ""
-#~ "Ви збираєтеся змінити мову мапи з %{oldLanguage} на %{newLanguage}. Після "
-#~ "цього деякі тексти можуть відображатися неправильно. Ви бажаєте "
-#~ "продовжити?"
+#~ msgid "Conditions:"
+#~ msgstr "Умови:"

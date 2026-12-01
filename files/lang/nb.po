@@ -3237,6 +3237,31 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+"På markedsplassen kan man bytte én type råvare mot en annen. Jo flere "
+"markedsplasser du eier, desto bedre vekslingskurs får du."
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+"På markedsplassen kan man bytte én type råvare mot en annen. Jo flere "
+"markedsplasser du eier, desto bedre vekslingskurs får du."
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3270,6 +3295,9 @@ msgstr "Dine råvarer"
 
 msgid "Available Trades"
 msgstr "Mulige bytter"
+
+msgid "Exchange Rate"
+msgstr ""
 
 msgid "guarded by %{count} %{monster}"
 msgstr "bevoktet av %{count} %{monster}"
@@ -4000,6 +4028,10 @@ msgid "Best Monster:"
 msgstr "Beste krigerslag:"
 
 #, fuzzy
+msgid "Select monster:"
+msgstr "Velg monster:"
+
+#, fuzzy
 msgid "Random Castle Name"
 msgstr "Vilkårlig borg"
 
@@ -4206,16 +4238,10 @@ msgstr "Last inn et eksisterende kart."
 msgid "Effects:"
 msgstr "Lydeffekter"
 
-#, fuzzy
-msgid "Conditions:"
+msgid "Computer colors allowed to get the event:"
 msgstr ""
-"Taps-\n"
-"vilkår"
 
 msgid "Cancel event after first visit"
-msgstr ""
-
-msgid "Computer colors allowed to get the event:"
 msgstr ""
 
 #, fuzzy
@@ -4249,6 +4275,14 @@ msgstr ""
 msgid "Delete the Secondary Skill from the event."
 msgstr ""
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Velg monster:"
+
+#, fuzzy
+msgid "Delete the monsters from the event."
+msgstr "Last inn et eksisterende kart."
+
 msgid "No resources will be part of this event."
 msgstr ""
 
@@ -4259,6 +4293,9 @@ msgid ""
 "If this checkbox is checked, the event will trigger only once. If not "
 "checked, the event will trigger every time one of the specified players "
 "crosses the event tile."
+msgstr ""
+
+msgid "No monster will be given by the event."
 msgstr ""
 
 #, fuzzy
@@ -5995,6 +6032,10 @@ msgstr "Opp"
 
 msgid "hotkey|default down"
 msgstr "Ned"
+
+#, fuzzy
+msgid "hotkey|default delete"
+msgstr "Venstre"
 
 msgid "hotkey|toggle fullscreen"
 msgstr "Fullskjerm"
@@ -8611,6 +8652,10 @@ msgstr ""
 "skal gi fra meg kartet gratis!\""
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -9139,6 +9184,16 @@ msgstr "Mana"
 
 msgid "View Spell Points Info"
 msgstr "Vis info om mana"
+
+#, fuzzy
+msgid "Sleep Mode"
+msgstr "Bekkmodus"
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 msgid "Set patrol radius in tiles:"
 msgstr ""
@@ -13171,10 +13226,10 @@ msgstr "Tilkall skip"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Tilkaller det nærmeste ledige og vennlige skipet til det nærmeste "
 "kystpunktet. Med vennlig skip menes et som du har lagd eller som du var den "
@@ -13413,38 +13468,8 @@ msgstr ""
 msgid "An unknown force is being resurrected..."
 msgstr "En ukjent styrke holder på å komme tilbake..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Grad: %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Øker en tropp sin angrepsevne."
-
-#~ msgid "Easy"
-#~ msgstr "Enkel"
-
-#~ msgid "Hard"
-#~ msgstr "Vanskelig"
-
 #, fuzzy
-#~ msgid ""
-#~ "RESURRECTION\n"
-#~ "CAMPAIGN"
+#~ msgid "Conditions:"
 #~ msgstr ""
-#~ "PRISEN\n"
-#~ "FOR\n"
-#~ "LOJALITET"
-
-#, fuzzy
-#~ msgid "Create a new map from scratch."
-#~ msgstr "Nytt kart fra bunnen av"
-
-#, fuzzy
-#~ msgid "and many-many other contributors and supporters!"
-#~ msgstr "og mange flere bidragsytere!"
-
-#~ msgid "AI"
-#~ msgstr "Datamaskin"
-
-#, fuzzy
-#~ msgid "Click to set this hero to be AI-controlled."
-#~ msgstr "Klikk her for å velge hvilket kart du vil spille."
+#~ "Taps-\n"
+#~ "vilkår"

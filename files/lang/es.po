@@ -3159,6 +3159,31 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+"El Mercado puede ser usado para convertir uno de los tipos de recursos en "
+"otro. Cuantos más mercados controles, mejor será el precio de intercambio."
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+"El Mercado puede ser usado para convertir uno de los tipos de recursos en "
+"otro. Cuantos más mercados controles, mejor será el precio de intercambio."
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3193,6 +3218,9 @@ msgstr "Tus recursos"
 
 msgid "Available Trades"
 msgstr "Tratos disponibles"
+
+msgid "Exchange Rate"
+msgstr ""
 
 msgid "guarded by %{count} %{monster}"
 msgstr "protegido por %{count} %{monster}"
@@ -3870,6 +3898,10 @@ msgstr "Personalidad:"
 msgid "Best Monster:"
 msgstr "Mejor monstruo:"
 
+#, fuzzy
+msgid "Select monster:"
+msgstr "Seleccionar monstruo:"
+
 msgid "Random Castle Name"
 msgstr "Nombre de castillo aleatorio"
 
@@ -4054,14 +4086,11 @@ msgstr "Eliminar un evento existente."
 msgid "Effects:"
 msgstr "Efectos:"
 
-msgid "Conditions:"
-msgstr "Condiciones:"
+msgid "Computer colors allowed to get the event:"
+msgstr "Colores de la IA que pueden activar el evento:"
 
 msgid "Cancel event after first visit"
 msgstr "Cancelar evento después de la primera visita"
-
-msgid "Computer colors allowed to get the event:"
-msgstr "Colores de la IA que pueden activar el evento:"
 
 msgid "Set Experience value:"
 msgstr "Establecer valor de experiencia:"
@@ -4090,6 +4119,14 @@ msgstr "Eliminar habilidad secundaria"
 msgid "Delete the Secondary Skill from the event."
 msgstr "Elimina la habilidad secundaria del evento."
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Seleccionar monstruos:"
+
+#, fuzzy
+msgid "Delete the monsters from the event."
+msgstr "Elimina la habilidad secundaria del evento."
+
 msgid "No resources will be part of this event."
 msgstr "Este evento no contará con recursos propios."
 
@@ -4104,6 +4141,10 @@ msgstr ""
 "Si esta casilla está marcada, el evento se activará solo una vez. Si no está "
 "marcada, el evento se activará cada vez que uno de los jugadores "
 "especificados cruce la casilla del evento."
+
+#, fuzzy
+msgid "No monster will be given by the event."
+msgstr "El evento no entregará ningún objeto."
 
 msgid "Click to make selection."
 msgstr "Haz clic para seleccionar."
@@ -5786,6 +5827,9 @@ msgid "hotkey|default up"
 msgstr ""
 
 msgid "hotkey|default down"
+msgstr ""
+
+msgid "hotkey|default delete"
 msgstr ""
 
 msgid "hotkey|toggle fullscreen"
@@ -8360,6 +8404,10 @@ msgstr ""
 "ofrezca mis mapas gratis\"."
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -8883,6 +8931,16 @@ msgstr "Establecer valor de puntos de hechizo:"
 
 msgid "View Spell Points Info"
 msgstr "Ver información sobre maná"
+
+#, fuzzy
+msgid "Sleep Mode"
+msgstr "Modo arroyo"
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 msgid "Set patrol radius in tiles:"
 msgstr "Establecer el radio de patrulla en casillas:"
@@ -12815,10 +12873,10 @@ msgstr "Llamar barco"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Llama a un barco amigo desocupado al punto de costa más cercano. Un barco "
 "amigo es aquel que has construido o has sido el último jugador en ocupar."
@@ -13051,26 +13109,5 @@ msgstr "Él le dijo: Yada yada yada... y entonces ella dijo: Bla, bla, bla..."
 msgid "An unknown force is being resurrected..."
 msgstr "Una fuerza desconocida está siendo resucitada..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Tasa: %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Incrementa la habilidad de ataque de una unidad."
-
-#~ msgid "Easy"
-#~ msgstr "Fácil"
-
-#~ msgid "Hard"
-#~ msgstr "Difícil"
-
-#, fuzzy
-#~ msgid ""
-#~ "RESURRECTION\n"
-#~ "CAMPAIGN"
-#~ msgstr ""
-#~ "CAMPAÑA\n"
-#~ "DE EXPAN-\n"
-#~ "SIÓN"
-
-#~ msgid "Create a new map from scratch."
-#~ msgstr "Crea un nuevo mapa desde cero."
+#~ msgid "Conditions:"
+#~ msgstr "Condiciones:"

@@ -3173,6 +3173,33 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+"La place du marché peut être utilisée pour convertir un type de ressource en "
+"un autre. Plus vous contrôlez de places de marchés, plus le taux de change "
+"est favorable."
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+"La place du marché peut être utilisée pour convertir un type de ressource en "
+"un autre. Plus vous contrôlez de places de marchés, plus le taux de change "
+"est favorable."
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3207,6 +3234,9 @@ msgstr "Vos ressources"
 
 msgid "Available Trades"
 msgstr "Échanges possibles"
+
+msgid "Exchange Rate"
+msgstr ""
 
 # artifact is guarded by? (=gardé). A mine is guarded by? (=gardée). Ruins are guarded by? (=gardées).
 msgid "guarded by %{count} %{monster}"
@@ -3916,6 +3946,10 @@ msgstr "Personnalité :"
 msgid "Best Monster:"
 msgstr "Meilleure créature :"
 
+#, fuzzy
+msgid "Select monster:"
+msgstr "Choisir créature :"
+
 msgid "Random Castle Name"
 msgstr "Nom du château aléatoire"
 
@@ -4110,16 +4144,10 @@ msgstr "Supprimer un événement existant."
 msgid "Effects:"
 msgstr "Effets"
 
-#, fuzzy
-msgid "Conditions:"
+msgid "Computer colors allowed to get the event:"
 msgstr ""
-"Conditions\n"
-"de défaite"
 
 msgid "Cancel event after first visit"
-msgstr ""
-
-msgid "Computer colors allowed to get the event:"
 msgstr ""
 
 #, fuzzy
@@ -4150,6 +4178,14 @@ msgstr ""
 msgid "Delete the Secondary Skill from the event."
 msgstr ""
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Choisir créature :"
+
+#, fuzzy
+msgid "Delete the monsters from the event."
+msgstr "Supprimer un artefact d'un événement."
+
 msgid "No resources will be part of this event."
 msgstr ""
 
@@ -4160,6 +4196,9 @@ msgid ""
 "If this checkbox is checked, the event will trigger only once. If not "
 "checked, the event will trigger every time one of the specified players "
 "crosses the event tile."
+msgstr ""
+
+msgid "No monster will be given by the event."
 msgstr ""
 
 #, fuzzy
@@ -5894,6 +5933,10 @@ msgstr "Direction haut"
 
 msgid "hotkey|default down"
 msgstr "Direction bas"
+
+#, fuzzy
+msgid "hotkey|default delete"
+msgstr "Direction gauche"
 
 msgid "hotkey|toggle fullscreen"
 msgstr "Basculer en plein écran"
@@ -8501,6 +8544,10 @@ msgstr ""
 "attendre de moi que je donne mes cartes gratuitement !\""
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -9030,6 +9077,16 @@ msgstr "Points de magie"
 
 msgid "View Spell Points Info"
 msgstr "Voir les infos sur les points de magie"
+
+#, fuzzy
+msgid "Sleep Mode"
+msgstr "Rivières"
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 #, fuzzy
 msgid "Set patrol radius in tiles:"
@@ -12941,10 +12998,10 @@ msgstr "Embarquement"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Invoque le bateau ami inoccupé le plus proche sur un emplacement côtier "
 "adjacent. Un bateau ami est un bateau que vous venez de construire ou que "
@@ -13179,42 +13236,8 @@ msgstr "Il lui a dit : Yada yada yada... et elle a répondu : Bla, bla, bla..."
 msgid "An unknown force is being resurrected..."
 msgstr "Une force inconnue est ressuscitée..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Taux : %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Augmente la statistique d'attaque d'une créature."
-
-#~ msgid "Easy"
-#~ msgstr "Facile"
-
-#~ msgid "Hard"
-#~ msgstr "Difficile"
-
 #, fuzzy
-#~ msgid ""
-#~ "RESURRECTION\n"
-#~ "CAMPAIGN"
+#~ msgid "Conditions:"
 #~ msgstr ""
-#~ "SCÉNARIO\n"
-#~ "DISC"
-
-#~ msgid "Create a new map from scratch."
-#~ msgstr "Créer une carte vierge."
-
-#~ msgid ""
-#~ "Cell\n"
-#~ "Details"
-#~ msgstr ""
-#~ "Details\n"
-#~ "cellule"
-
-#~ msgid "and many-many other contributors and supporters!"
-#~ msgstr "et de nombreux autres contributeurs et soutiens !"
-
-#~ msgid "AI"
-#~ msgstr "IA"
-
-#, fuzzy
-#~ msgid "Click to set this hero to be AI-controlled."
-#~ msgstr "Cliquez ici pour sélectionner cette couleur."
+#~ "Conditions\n"
+#~ "de défaite"

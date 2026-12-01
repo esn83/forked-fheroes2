@@ -3052,6 +3052,25 @@ msgid "n/a"
 msgstr "n/d"
 
 msgid ""
+"The Trading Post provides exchange rates equivalent to %{count} marketplaces."
+msgstr ""
+
+msgid ""
+"You currently control 1 marketplace. The more marketplaces you control, the "
+"better the exchange rate."
+msgstr ""
+
+msgid ""
+"You currently control enough marketplaces that the exchange rate has peaked. "
+"Controlling additional marketplaces will not improve the exchange rate."
+msgstr ""
+
+msgid ""
+"You currently control %{count} marketplaces. The more marketplaces you "
+"control, the better the exchange rate."
+msgstr ""
+
+msgid ""
 "Please inspect our fine wares. If you feel like offering a trade, click on "
 "the items you wish to trade with and for."
 msgstr ""
@@ -3083,6 +3102,9 @@ msgstr "Le Tue Risorse"
 
 msgid "Available Trades"
 msgstr "Scambi disponibili"
+
+msgid "Exchange Rate"
+msgstr ""
 
 msgid "guarded by %{count} %{monster}"
 msgstr "Protetto/a da %{count} %{monster}"
@@ -3806,6 +3828,10 @@ msgid "Best Monster:"
 msgstr "Miglior Mostro:"
 
 #, fuzzy
+msgid "Select monster:"
+msgstr "Scegli mostro:"
+
+#, fuzzy
 msgid "Random Castle Name"
 msgstr "Castello casuale"
 
@@ -4004,16 +4030,10 @@ msgstr ""
 msgid "Effects:"
 msgstr "Effetti"
 
-#, fuzzy
-msgid "Conditions:"
+msgid "Computer colors allowed to get the event:"
 msgstr ""
-"Condizioni\n"
-"Sconfitta"
 
 msgid "Cancel event after first visit"
-msgstr ""
-
-msgid "Computer colors allowed to get the event:"
 msgstr ""
 
 #, fuzzy
@@ -4046,6 +4066,13 @@ msgstr ""
 msgid "Delete the Secondary Skill from the event."
 msgstr ""
 
+#, fuzzy
+msgid "Delete Monsters"
+msgstr "Scegli mostro:"
+
+msgid "Delete the monsters from the event."
+msgstr ""
+
 msgid "No resources will be part of this event."
 msgstr ""
 
@@ -4056,6 +4083,9 @@ msgid ""
 "If this checkbox is checked, the event will trigger only once. If not "
 "checked, the event will trigger every time one of the specified players "
 "crosses the event tile."
+msgstr ""
+
+msgid "No monster will be given by the event."
 msgstr ""
 
 #, fuzzy
@@ -5699,6 +5729,10 @@ msgstr ""
 
 msgid "hotkey|default down"
 msgstr ""
+
+#, fuzzy
+msgid "hotkey|default delete"
+msgstr "Piazza del Mercato"
 
 msgid "hotkey|toggle fullscreen"
 msgstr ""
@@ -7959,6 +7993,10 @@ msgid ""
 msgstr ""
 
 msgid ""
+"The monsters cannot join your full army. Insulted by this, they run away."
+msgstr ""
+
+msgid ""
 "You come upon an obelisk made from a type of stone you have never seen "
 "before. Staring at it intensely, the smooth surface suddenly changes to an "
 "inscription. The inscription is a piece of a lost ancient map. Quickly you "
@@ -8368,6 +8406,15 @@ msgstr "Pt. Magia"
 
 msgid "View Spell Points Info"
 msgstr "Mostra dettagli sui Punti Magia"
+
+msgid "Sleep Mode"
+msgstr ""
+
+msgid ""
+"The Hero is currently in sleep mode. When a Hero is in sleep mode, the "
+"player will not be reminded of any remaining movement points for this Hero "
+"when ending their turn."
+msgstr ""
 
 msgid "Set patrol radius in tiles:"
 msgstr ""
@@ -11928,10 +11975,10 @@ msgstr "Richiama Nave"
 
 #, fuzzy
 msgid ""
-"Summons the nearest unoccupied and either friendly or neutral boat to an "
+"Summons the nearest unoccupied boat that is either friendly or neutral to an "
 "adjacent shore location. A friendly boat is one which you just built or were "
 "the most recent player to occupy. A neutral boat is one which no player has "
-"occupied yet."
+"yet occupied."
 msgstr ""
 "Convoca una nave attualmente libera, amica e più vicina ad una costa "
 "adiacente. Una nave amica vuol dire o una che hai appena costruita, o una "
@@ -12167,15 +12214,8 @@ msgstr ""
 msgid "An unknown force is being resurrected..."
 msgstr "Una forza sconosciuta sta risorgendo..."
 
-#~ msgid "(Rate: %{percent})"
-#~ msgstr "(Grado: %{percent})"
-
-#~ msgid "Increases a unit's attack skill."
-#~ msgstr "Incrementa la capacità d'attacco di un'unità."
-
-#~ msgid "AI"
-#~ msgstr "Computer"
-
 #, fuzzy
-#~ msgid "Click to set this hero to be AI-controlled."
-#~ msgstr "Clicca per andare alla città succ."
+#~ msgid "Conditions:"
+#~ msgstr ""
+#~ "Condizioni\n"
+#~ "Sconfitta"
